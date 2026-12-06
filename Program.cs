@@ -4,7 +4,6 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddDbContext<JopaDbContext>(options =>
     options.UseSqlite("Data Source=app.db"));
 var app = builder.Build();
-var Jopas = new List<Jopa>();
 
 using (var scope = app.Services.CreateScope())
 {
